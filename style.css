@@ -2,6 +2,52 @@ body {
   background-color: #FFFBF5; 
 }
 
+
+.navbar {
+  display: flex;
+  align-items: center;
+  padding: 15px 6%;
+  background-color: #FFFBF5;
+  border-bottom: 2px solid #F0687F;
+  gap: 20px;
+  
+}
+
+
+nav {
+  display: flex;
+  gap: 30px;
+}
+
+nav a {
+  font-family: "bookmania", serif;
+  font-size: 1.1em;
+  color: #8C4C13;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #F0687F;
+}
+
+
+.header {
+  background-color: #F0687F;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 40px 8%;
+  width: 100%;
+}
+
+.header-text {
+  flex: 1.5;
+  min-width: 0;
+}
+
 h1 {
 font-size: clamp(70px, 12vw, 137.77px);
 font-family: "new-spirit-compressed", sans-serif;
@@ -13,7 +59,7 @@ text-align: center;
 white-space: nowrap;
 }
 
-/*hover, focus*/
+
 
 body:has(.carousel:hover, .carousel-bottom:hover) 
 .top-containers,
@@ -64,7 +110,7 @@ body:has(.carousel:hover, .carousel-bottom:hover)
   animation-direction: reverse; 
 }
 
-/*.box:hover {transform: translate(-50%, -50%) scale(1.15);*/
+
 
   .box {
   transition: transform 0.3s ease;
@@ -125,7 +171,6 @@ img {
 
 .image-7 {
   margin-top: 20px;
-  margin-left: ;
 }
 
 a {
@@ -185,6 +230,11 @@ to {translate: -100%}
 
 @media screen and (max-width: 1000px) {
 
+  .header {
+    padding: 40px 5%;
+    gap: 25px;
+  }
+
 
   .top-containers[aria-hidden],
   .bottom-containers[aria-hidden] {
@@ -242,6 +292,10 @@ to {translate: -100%}
   margin: 0;
 }
 
+ .image-4 {
+    
+  }
+
   .set {
   width: 100%;
   height: auto;
@@ -255,26 +309,77 @@ to {translate: -100%}
   .item {
      font-size: clamp(18px, 10vw, 22px);
   }
+
 }
 
 
-
- @media screen and (max-width: 760px) {
+ @media screen and (max-width: 750px) {
   main {
+    width: 100%;
+    max-width: 0 auto;
     grid-template-columns: 1fr;
     padding: 20px 40px;
+    align-items: center;
+    box-sizing: border-box;
+  }
+
+.navbar {
+    padding: 15px 20px;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  
+  nav {
+    gap: 12px;
+  }
+
+  nav a {
+    font-size: 0.85em;
+  }
+
+  .header {
+    flex-direction: column;
+    padding: 30px 25px;
+    gap: 20px;
+  }
+
+  .header-text {
+    width: 100%;
+  }
+ h1 {
+  font-size: clamp(40px, 12vw, 90px);
+  grid-column: 1 / -1;
+  margin: 20px 20px 10px;
   }
 
   .top-containers a,
   .bottom-containers a {
     width: 100%;
-    flex-shrink: 5;
+    flex-shrink: 6;
   }
 
-  .box {
-    width: 100%;
+
+  .box,
+  .set {
+    width: 80%;
+    box-sizing: border-box;
+    margin: auto;
   }
+
+  .box img {
+  width: 60%;
+  height: auto;
+  position: absolute;
 }
+
+.item {
+  width: 80%;
+  justify-items: center;
+  margin: 7px auto auto auto;
+  
+  }
+
+ 
 }
 
 
